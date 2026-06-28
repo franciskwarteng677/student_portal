@@ -88,7 +88,7 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/student_portal.git
+git clone https://github.com/franciskwarteng677/student_portal.git
 cd student_portal
 ```
 
