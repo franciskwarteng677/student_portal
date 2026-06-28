@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="detail-layout">
+  <aside class="profile-card"><img src="{{ url_for('static', filename='uploads/' ~ student.image_filename) }}" alt="Student image"><h2>{{ full_name(student) }}</h2><span id="statusBadge" class="badge {{ student.admission_status }}">{{ student.admission_status }}</span></aside>
+  <section class="info-card"><h2>Personal Information</h2><p><b>Email:</b> {{ student.email }}</p><p><b>Gender:</b> {{ student.gender }}</p><p><b>Phone Number:</b> {{ student.phone_number }}</p><p><b>Date Of Birth:</b> {{ student.date_of_birth }}</p><p><b>Address:</b> {{ student.address }}</p></section>
+</section>
+<section class="info-card"><h2>Other Information</h2><div class="grid three"><p><b>State/Region:</b> {{ student.state_of_origin }}</p><p><b>District:</b> {{ student.local_government }}</p><p><b>Next Of Kin:</b> {{ student.next_of_kin }}</p></div></section>
+<section class="info-card"><h2>Academics Related Information</h2><div class="grid three"><p><b>JAMB Score:</b> {{ student.jamb_score }}</p><p><b>Status:</b> <span id="statusText">{{ student.admission_status }}</span></p><label><b>Change Status:</b><select id="statusSelect" data-url="{{ url_for('update_status', student_id=student.id) }}"><option value="">Change-Status</option><option value="admitted">Admitted</option><option value="rejected">Rejected</option><option value="undecided">Undecided</option></select></label></div></section>
+<form method="post" action="{{ url_for('delete_student', student_id=student.id) }}" onsubmit="return confirm('Delete this student record?')"><button class="btn danger" type="submit">Delete Student</button> <a class="btn" href="{{ url_for('students') }}">Back to Records</a></form>
+{% endblock %}

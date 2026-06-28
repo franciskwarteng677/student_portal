@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Student Records Management System</p>
+    <h1>Student Main Portal</h1>
+    <p>Manage student personal records, academic information, profile images, and admission status from one clean portal.</p>
+    <a class="btn primary" href="{{ url_for('form') }}">Get Started</a>
+  </div>
+  <div class="hero-card">
+    <div class="circle"></div>
+    <div class="mock-card">
+      <span class="mini-avatar"></span>
+      <h3>Digital Student Profile</h3>
+      <p>Fast entry • Secure storage • Easy viewing</p>
+    </div>
+  </div>
+</section>
+{% endblock %}

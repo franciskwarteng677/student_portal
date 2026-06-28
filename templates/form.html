@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="page-head"><h1>Student Portal Form</h1><p>Please fill in all required information.</p></section>
+<form class="form-panel" method="post" action="{{ url_for('create_student') }}" enctype="multipart/form-data">
+  <h2>Personal Information</h2>
+  <label class="wide">Upload Image<input type="file" name="student_image" accept="image/*" required></label>
+  <div class="grid">
+    <label>First Name<input type="text" name="first_name" placeholder="Enter First Name" required></label>
+    <label>Middle Name<input type="text" name="middle_name" placeholder="Enter Middle Name"></label>
+    <label>Last Name<input type="text" name="last_name" placeholder="Enter Last Name" required></label>
+    <label>Email<input type="email" name="email" placeholder="Enter Email Address" required></label>
+    <label>Date of Birth<input type="date" name="date_of_birth" required></label>
+    <fieldset><legend>Gender</legend><label><input type="radio" name="gender" value="male" required> Male</label><label><input type="radio" name="gender" value="female"> Female</label></fieldset>
+    <label>Phone Number<input type="text" name="phone_number" placeholder="Enter Phone Number" required></label>
+    <label>Address<textarea name="address" placeholder="Enter Address" required></textarea></label>
+    <label>State/Region of Origin<select name="state_of_origin" id="regionSelect" required><option value="">Select Region</option>{% for region in regions %}<option value="{{ region }}">{{ region }}</option>{% endfor %}</select></label>
+    <label>Local Government / District<select name="local_government" id="districtSelect" required><option value="">Select District</option></select></label>
+  </div>
+  <h2>Academics Related Information</h2>
+  <div class="grid">
+    <label>Next of Kin<input type="text" name="next_of_kin" placeholder="Enter Next of Kin" required></label>
+    <label>JAMB Score<input type="number" name="jamb_score" min="0" max="400" placeholder="Enter JAMB Score" required></label>
+  </div>
+  <button class="btn primary wide-btn" type="submit">Submit</button>
+</form>
+{% endblock %}
