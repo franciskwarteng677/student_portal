@@ -185,5 +185,5 @@ Developed as a Flask student portal project to demonstrate web application devel
 
 **Francis Kwarteng**
 
-- GitHub: `https://github.com/your-username`
-- LinkedIn: `https://www.linkedin.com/in/your-linkedin-profile`
+- GitHub: `https://github.com/franciskwarteng677`
+- LinkedIn: `https://www.linkedin.com/in/francis-kwarteng-53065734b`
