@@ -88,7 +88,7 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/student_portal.git
+git clone https://github.com/franciskwarteng677/student_portal.git
 cd student_portal
 ```
 
@@ -185,5 +185,5 @@ Developed as a Flask student portal project to demonstrate web application devel
 
 **Francis Kwarteng**
 
-- GitHub: `https://github.com/your-username`
-- LinkedIn: `https://www.linkedin.com/in/your-linkedin-profile`
+- GitHub: `https://github.com/franciskwarteng677`
+- LinkedIn: `https://www.linkedin.com/in/francis-kwarteng-53065734b`
