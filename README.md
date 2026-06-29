@@ -34,19 +34,19 @@ Add screenshots to a `screenshots/` folder and update the image paths below when
 
 ### Home Page
 
-![Home Page Screenshot](screenshots/home-page.png)
+![Home Page Screenshot](screenshots/home.png)
 
 ### Registration Form
 
-![Registration Form Screenshot](screenshots/registration-form.png)
+![Registration Form Screenshot](screenshots/form.png)
 
 ### Students Records
 
-![Students Records Screenshot](screenshots/students-records.png)
+![Students Records Screenshot](screenshots/students.png)
 
 ### Student Details
 
-![Student Details Screenshot](screenshots/student-details.png)
+![Student Details Screenshot](screenshots/details.png)
 
 ## Technologies Used
 
